@@ -1,0 +1,21 @@
+{
+  "customer": {
+    "bill_to": {
+      "name":    "John Doe",
+      "address": "123 Main Street, New York, USA",
+      "email":   "john.doe@example.com"
+    },
+    "ship_to": {
+      "name":    "John Doe",
+      "address": "123 Main Street, New York, USA",
+      "email":   "john.doe@example.com"
+    }
+  },
+  "items": [
+    { "description": "Web Design Service",   "quantity": 1, "unit_price": 500.00 },
+    { "description": "Domain Registration",  "quantity": 2, "unit_price": 15.00  },
+    { "description": "Hosting (Annual Plan)", "quantity": 1, "unit_price": 120.00 }
+  ],
+  "discount_percent": 5,
+  "notes": "Thank you for your business! For queries, contact us at contact@on.solutions.com"
+}
